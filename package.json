@@ -33,9 +33,9 @@
 		"vitest": "5.1.2"
 	},
 	"dependencies": {
-		"@aws-lambda-powertools/batch": "2.36.0",
-		"@aws-lambda-powertools/jmespath": "2.36.0",
-		"@aws-lambda-powertools/logger": "2.36.0",
+		"@aws-lambda-powertools/batch": "2.37.0",
+		"@aws-lambda-powertools/jmespath": "2.37.0",
+		"@aws-lambda-powertools/logger": "2.37.0",
 		"@aws-sdk/client-s3": "3.1179.0",
 		"@aws-sdk/client-textract": "3.1179.0",
 		"amazon-textract-response-parser": "0.4.3",
