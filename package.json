@@ -23,13 +23,13 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
 		"@tsconfig/node24": "24.0.6",
-		"@types/aws-lambda": "8.10.164",
-		"@types/node": "26.6.11",
+		"@types/aws-lambda": "8.10.166",
+		"@types/node": "26.6.12",
 		"aws-cdk": "2.1152.0",
 		"aws-sdk-client-mock": "4.1.0",
 		"aws-sdk-client-mock-vitest": "8.0.0",
 		"chalk": "6.0.1",
-		"typescript": "7.0.2",
+		"typescript": "7.1.2",
 		"vitest": "5.1.2"
 	},
 	"dependencies": {
